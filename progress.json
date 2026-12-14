@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:20:13.654Z",
+  "generated_at": "2026-12-14T17:27:22.432Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -507,6 +507,19 @@
       "last_pushed_at": "2026-12-11T21:20:12.691Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:40": {
+      "kind": "problem",
+      "id": "40",
+      "title": "Implementing a Custom Dense Layer in Python",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/40",
+      "path": "problems/0040-implementing-a-custom-dense-layer-in-python",
+      "first_solved_at": "2026-12-14T17:27:21.779Z",
+      "last_pushed_at": "2026-12-14T17:27:21.779Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }
